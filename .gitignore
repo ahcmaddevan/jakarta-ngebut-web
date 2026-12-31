@@ -6,3 +6,11 @@ out
 *.tsbuildinfo
 next-env.d.ts
 .DS_Store
+
+# Kunci tanda tangan APK. Jangan pernah masuk ke repo ini.
+*.jks
+*.keystore
+*.p12
+kunci*
+sandi*
+silsilah*

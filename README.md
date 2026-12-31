@@ -42,6 +42,8 @@ npx vercel --prod   # tayang
 2. Ubah `versi` di `lib/situs.ts`.
 3. Push atau deploy lagi. Ukuran dan kode SHA-256 di situs dihitung ulang sendiri.
 
+APK baru harus ditandatangani kunci yang sama (`jakarta-ngebut.jks`) dan `versionCode`-nya lebih besar, supaya bisa dipasang di atas versi lama. Kuncinya jangan pernah disimpan di repo ini.
+
 ## Kalau yang mengunduh sudah ramai
 
 Paket gratis Vercel memberi 100 GB per bulan, cukup untuk sekitar 2.000 unduhan APK. Kalau lebih, taruh APK-nya di GitHub Releases, lalu isi alamatnya di `lib/situs.ts`:
