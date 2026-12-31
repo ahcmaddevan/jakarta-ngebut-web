@@ -9,8 +9,8 @@ export const SITUS = {
   apkMB: 0,
 
   // Kontak di kaki halaman dan halaman privasi. Yang dikosongkan ('') tidak ditampilkan.
-  whatsapp: '', // contoh: '081234567890'
-  email: '', // contoh: 'halo@domainmu.com'
+  whatsapp: '085784856257', // contoh: '081234567890'
+  email: 'teamlynovra@gmail.com', // contoh: 'halo@domainmu.com'
 
   privasiSejak: '31 Desember 2026',
 };
