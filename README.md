@@ -57,13 +57,13 @@ Sesudah itu hapus berkas di `public/unduh`.
 
 | Yang diubah | Tempatnya |
 |---|---|
-| Versi, alamat APK, kontak | `lib/situs.ts` |
+| Versi, alamat APK, nomor WhatsApp, email | `lib/situs.ts` |
 | Nama dan keterangan trek, data mobil | `lib/data.ts` |
 | Judul, pertanyaan, langkah pasang | `app/page.tsx` |
 | Panduan pasang, privasi | `app/cara-pasang/page.tsx`, `app/privasi/page.tsx` |
 | Warna rambu dan tata letak | `app/globals.css` |
 | Video bagian atas | `public/video` (yang `tegak` untuk HP) |
 
-`kontak` di `lib/situs.ts` masih kosong. Isi supaya pemain bisa menghubungimu dari halaman privasi.
+`whatsapp` dan `email` di `lib/situs.ts` dipakai di kaki halaman dan halaman privasi. Yang dikosongkan tidak ditampilkan.
 
 Huruf Overpass dan Kanit memakai lisensi SIL OFL, salinannya ada di `app/fonts`.

@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import { SITUS } from '@/lib/situs';
+import { KONTAK, SITUS } from '@/lib/situs';
 import logo from '@/public/gambar/logo.webp';
 
 export function Kepala() {
@@ -30,7 +30,11 @@ export function Kaki() {
           <Link href="/#mabar">Main bareng</Link>
           <Link href="/cara-pasang">Cara pasang</Link>
           <Link href="/privasi">Privasi</Link>
-          {SITUS.kontak && <a href={SITUS.kontak.href}>{SITUS.kontak.label}</a>}
+          {KONTAK.map((k) => (
+            <a key={k.href} href={k.href}>
+              {k.label}
+            </a>
+          ))}
         </nav>
         <p>Versi {SITUS.versi} untuk Android. Ini cuma game. Di jalan sungguhan, pelan-pelan saja.</p>
       </div>

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { Kaki, Kepala } from '@/components/Kerangka';
-import { SITUS } from '@/lib/situs';
+import { KONTAK, SITUS } from '@/lib/situs';
 
 export const metadata: Metadata = {
   title: 'Kebijakan privasi',
@@ -63,12 +63,17 @@ export default function Privasi() {
           aplikasinya, dan hapus berkas di folder Download/Jakarta Ngebut.
         </p>
 
-        {SITUS.kontak && (
+        {KONTAK.length > 0 && (
           <>
             <h2>Kontak</h2>
-            <p>
-              <a href={SITUS.kontak.href}>{SITUS.kontak.label}</a>
-            </p>
+            <p>Ada pertanyaan soal data atau gamenya? Hubungi kami lewat:</p>
+            <ul className="kontak">
+              {KONTAK.map((k) => (
+                <li key={k.href}>
+                  <a href={k.href}>{k.label}</a>
+                </li>
+              ))}
+            </ul>
           </>
         )}
       </main>

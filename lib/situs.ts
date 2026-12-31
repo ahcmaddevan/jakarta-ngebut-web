@@ -8,12 +8,23 @@ export const SITUS = {
   apk: '/unduh/Jakarta-Ngebut.apk',
   apkMB: 0,
 
-  // Email atau tautan WhatsApp untuk halaman privasi dan kaki halaman. Dikosongkan = tidak ditampilkan.
-  // Contoh: { label: 'halo@domainmu.com', href: 'mailto:halo@domainmu.com' }
-  kontak: null as { label: string; href: string } | null,
+  // Kontak di kaki halaman dan halaman privasi. Yang dikosongkan ('') tidak ditampilkan.
+  whatsapp: '', // contoh: '081234567890'
+  email: '', // contoh: 'halo@domainmu.com'
 
   privasiSejak: '31 Desember 2026',
 };
+
+/** Daftar kontak yang sudah jadi tautan. Nomor 08... otomatis diubah ke 628... untuk wa.me. */
+export const KONTAK: { label: string; href: string }[] = [];
+const nomor = SITUS.whatsapp.replace(/\D/g, '').replace(/^0/, '62');
+if (nomor) {
+  KONTAK.push({
+    label: 'WhatsApp',
+    href: `https://wa.me/${nomor}?text=${encodeURIComponent(`Halo, saya mau tanya soal ${SITUS.nama}.`)}`,
+  });
+}
+if (SITUS.email) KONTAK.push({ label: SITUS.email, href: `mailto:${SITUS.email}` });
 
 /** Alamat situs. Di Vercel terisi sendiri dari domain produksi, atau atur lewat NEXT_PUBLIC_SITE_URL. */
 export const ALAMAT =
