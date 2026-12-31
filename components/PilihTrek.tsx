@@ -18,7 +18,7 @@ export function PilihTrek() {
           {TREK.map((t, n) => (
             <Image
               key={t.id}
-              src={`/gambar/trek-${t.id}.jpg`}
+              src={`/gambar/jalur-${t.id}.jpg`}
               alt={n === i ? `Balapan di trek ${t.nama}` : ''}
               width={1280}
               height={720}
