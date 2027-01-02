@@ -1,7 +1,7 @@
 // Semua yang sering diubah ada di sini.
 export const SITUS = {
   nama: 'Jakarta Ngebut',
-  versi: '10.4',
+  versi: '10.8',
 
   // Berkas APK. Bisa jalur di folder public, atau alamat lengkap (misalnya dari GitHub Releases).
   // Kalau memakai alamat lengkap, isi juga apkMB karena ukurannya tidak bisa dibaca otomatis.
