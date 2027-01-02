@@ -970,3 +970,8 @@ details p {
     font-size: 1.5rem;
   }
 }
+
+/* paragraf yang berurutan di halaman tulisan */
+.tulisan p + p {
+  margin-top: 0.9em;
+}

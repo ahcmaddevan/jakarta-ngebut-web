@@ -6,7 +6,7 @@ import { SITUS } from '@/lib/situs';
 
 export const metadata: Metadata = {
   title: 'Cara pasang di Android',
-  description: 'Cara memasang dan memperbarui APK Jakarta Ngebut, memulihkan akun, dan mengatasi pesan kesalahan.',
+  description: 'Cara memasang dan memperbarui APK Jakarta Ngebut, masuk ke akun, dan mengatasi pesan kesalahan.',
 };
 
 export default function CaraPasang() {
@@ -36,10 +36,15 @@ export default function CaraPasang() {
           Untuk main bareng, semua orang di ruang itu perlu memakai versi yang sama.
         </p>
 
-        <h2>Memulihkan akun</h2>
+        <h2>Akun dan progres</h2>
         <p>
-          Game menyalin akunmu ke folder <b>Download/Jakarta Ngebut</b>. Kalau game pernah dicopot atau kamu ganti HP, salin berkas itu ke
-          HP yang baru. Di layar daftar, tekan <b>Pulihkan akun lama</b> dan pilih berkasnya. Kalau ada beberapa, ambil yang paling baru.
+          Waktu pertama dibuka, daftar dengan username, email, dan kata sandi. Progresmu disimpan di akun itu. Ganti HP atau game sempat
+          dicopot? Pasang lagi, pilih <b>Masuk</b>, dan progresmu kembali. Simpan juga <b>kode pemulihan</b> yang muncul sesudah daftar, untuk
+          jaga-jaga kalau lupa kata sandi.
+        </p>
+        <p>
+          Belum sempat daftar dan game terlanjur dicopot? Di layar Daftar, tekan <b>Pulihkan dari berkas</b>, lalu pilih berkas di folder{' '}
+          <b>Download/Jakarta Ngebut</b>. Kalau ada beberapa, ambil yang paling baru.
         </p>
 
         <h2>Kalau gagal</h2>
@@ -47,7 +52,7 @@ export default function CaraPasang() {
           <dt>“Aplikasi tidak terpasang”</dt>
           <dd>
             Biasanya memori HP penuh, atau di HP sudah ada versi yang lebih baru atau dari sumber lain. Kosongkan memori dulu. Kalau masih
-            gagal, copot versi lama, pasang lagi, lalu pulihkan akunmu.
+            gagal, copot versi lama, pasang lagi, lalu masuk ke akunmu.
           </dd>
           <dt>“Ada masalah saat mengurai paket”</dt>
           <dd>Unduhannya terputus di tengah jalan, atau HP-mu masih di bawah Android 10. Hapus berkasnya, lalu unduh lagi.</dd>

@@ -19,20 +19,29 @@ export default function Privasi() {
 
         <h2>Data yang dikumpulkan</h2>
         <p>
-          Aplikasi ini tidak meminta data pribadi seperti email, nomor telepon, atau lokasi. Tidak ada iklan dan tidak ada layanan analitik.
-          Yang dikirim lewat internet hanya yang dijelaskan di bagian Papan peringkat dan Main bareng.
+          Kamu bisa bermain tanpa akun. Kalau mendaftar, data berikut disimpan di server kami: username, email, kata sandi dalam bentuk
+          acak yang tidak bisa dibaca, progres game (nama pembalap, koin, mobil, rekor, dan sejenisnya), tanggal daftar, dan waktu terakhir
+          masuk.
+        </p>
+        <p>
+          Email hanya dipakai untuk masuk dan memulihkan akun, tidak ditampilkan ke pemain lain. Alamat IP dipakai sebentar untuk mencegah
+          percobaan masuk berulang dan tidak disimpan di akun. Kami tidak meminta nomor telepon atau lokasi, tidak memasang iklan atau
+          layanan analitik, dan tidak menjual data.
+        </p>
+        <p>
+          Isi pengiriman antara game dan server akun dienkripsi dan lewat jaringan Cloudflare. Data akun disimpan selama akunnya ada.
         </p>
 
         <h2>Data yang disimpan di HP</h2>
         <p>
-          Nama pembalap yang kamu ketik, koin, mobil, rekor, dan pengaturan disimpan di dalam HP. Kalau pencadangan Android menyala,
-          simpanan game bisa ikut dicadangkan ke akun Google milikmu. Salinan yang sama ditulis otomatis ke folder Download/Jakarta Ngebut
-          di HP supaya akunmu bisa dipulihkan. Berkas itu tidak dikirim ke mana-mana.
+          Progres dan pengaturan juga disimpan di dalam HP supaya game bisa dimainkan tanpa internet. Kalau pencadangan Android menyala,
+          simpanan game bisa ikut dicadangkan ke akun Google milikmu. Salinan progres ditulis otomatis ke folder Download/Jakarta Ngebut di
+          HP. Kata sandi tidak ikut disimpan di sana.
         </p>
 
         <h2>Izin yang dipakai</h2>
         <p>
-          Getar untuk getaran waktu tabrakan. Internet dan siaran WiFi untuk main bareng dan papan peringkat. Sensor gerak hanya dibaca
+          Getar untuk getaran waktu tabrakan. Internet dan siaran WiFi untuk akun, main bareng, dan papan peringkat. Sensor gerak hanya dibaca
           waktu fitur setir miring dinyalakan, dan tidak disimpan. Foto dan video balapan hanya disimpan ke galeri kalau kamu menekan tombol
           Simpan.
         </p>
@@ -59,8 +68,13 @@ export default function Privasi() {
 
         <h2>Menghapus data</h2>
         <p>
-          Matikan “Ikut papan peringkat” dulu kalau catatanmu mau ikut terhapus. Lalu hapus data aplikasi lewat Setelan Android atau copot
-          aplikasinya, dan hapus berkas di folder Download/Jakarta Ngebut.
+          Untuk menghapus akun, buka Pengaturan, Kelola akun, lalu Hapus akun. Akun, email, progres, dan catatan papan peringkatnya dihapus
+          dari server saat itu juga. Kalau server punya cadangan, salinan di dalamnya hilang waktu cadangan itu diganti. Tidak bisa masuk ke
+          akunmu? Hubungi kami lewat kontak di bawah.
+        </p>
+        <p>
+          Untuk menghapus data di HP, matikan “Ikut papan peringkat” dulu, hapus data aplikasi lewat Setelan Android atau copot aplikasinya,
+          lalu hapus berkas di folder Download/Jakarta Ngebut.
         </p>
 
         {KONTAK.length > 0 && (

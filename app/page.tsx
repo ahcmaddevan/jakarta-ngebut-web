@@ -22,15 +22,19 @@ const TANYA = [
   },
   {
     t: 'Harus online terus?',
-    j: 'Nggak. Karier, balapan lawan bot, dan garasi bisa tanpa internet. Main bareng satu WiFi atau hotspot juga bisa. Internet dipakai untuk main jarak jauh, lawan acak, dan papan peringkat.',
+    j: 'Nggak. Karier, balapan lawan bot, dan garasi bisa tanpa internet. Main bareng satu WiFi atau hotspot juga bisa. Internet dipakai untuk menyimpan progres ke akun, main jarak jauh, lawan acak, dan papan peringkat.',
   },
   {
     t: 'Kenapa Android kasih peringatan waktu dipasang?',
     j: 'Karena APK ini dipasang langsung, bukan lewat toko aplikasi. Unduh hanya dari situs ini. Kalau mau memastikan berkasnya asli, cocokkan kode SHA-256 di halaman Cara pasang.',
   },
   {
-    t: 'Akunku hilang nggak kalau update?',
-    j: 'Nggak, asal versi baru dipasang di atas versi lama tanpa mencopotnya. Akunmu juga disalin otomatis ke folder Download/Jakarta Ngebut di HP.',
+    t: 'Akunku hilang nggak kalau update atau ganti HP?',
+    j: 'Nggak, kalau kamu sudah daftar. Progres disimpan di akunmu, jadi tinggal masuk dengan username atau email dan kata sandi di HP mana pun. Progres dari versi lama ikut masuk waktu kamu mendaftar.',
+  },
+  {
+    t: 'Lupa kata sandi, gimana?',
+    j: 'Di layar Masuk, tekan Lupa kata sandi dan pakai kode pemulihan yang muncul waktu kamu daftar. Kalau kodenya hilang, hubungi kami lewat kontak di bawah.',
   },
   {
     t: 'Kode ruang temanku nggak ketemu.',
